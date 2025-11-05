@@ -1,0 +1,53 @@
+/* Conteneur principal */
+.user-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  list-style-type: none;
+}
+
+/* Carte de chaque utilisateur */
+.user-item {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.user-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Lien utilisateur */
+.user-item a {
+  text-decoration: none;
+  color: #222;
+  display: block;
+}
+
+/* Nom */
+.user-item strong {
+  display: block;
+  font-size: 18px;
+  color: #007bff;
+  margin-bottom: 8px;
+}
+
+/* Username, email, ville */
+.user-item p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Titre de la page */
+h2 {
+  text-align: center;
+  font-size: 24px;
+  color: #222;
+  margin-top: 20px;
+}
